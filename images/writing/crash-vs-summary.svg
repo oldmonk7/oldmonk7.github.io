@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="420" fill="#fff"/>
+  <rect x="10" y="10" width="385" height="360" fill="#f4f4f4" stroke="#222" stroke-width="3"/>
+  <rect x="405" y="10" width="385" height="360" fill="#f4f4f4" stroke="#222" stroke-width="3"/>
+  <text x="202" y="48" font-size="22" font-weight="700" text-anchor="middle">WHAT HAPPENED</text>
+  <text x="597" y="48" font-size="22" font-weight="700" text-anchor="middle">THE AI SUMMARY</text>
+  <text x="597" y="72" font-size="15" font-style="italic" text-anchor="middle" fill="#666">(dramatization)</text>
+  <!-- road -->
+  <line x1="30" y1="290" x2="375" y2="290" stroke="#222" stroke-width="3"/>
+  <line x1="40" y1="310" x2="80" y2="310" stroke="#999" stroke-width="3"/><line x1="120" y1="310" x2="160" y2="310" stroke="#999" stroke-width="3"/><line x1="200" y1="310" x2="240" y2="310" stroke="#999" stroke-width="3"/><line x1="280" y1="310" x2="320" y2="310" stroke="#999" stroke-width="3"/>
+  <!-- car -->
+  <rect x="70" y="235" width="140" height="45" rx="10" fill="#cfd8ff" stroke="#222" stroke-width="3"/>
+  <path d="M100 235 L120 205 H175 L195 235" fill="#cfd8ff" stroke="#222" stroke-width="3"/>
+  <circle cx="105" cy="285" r="14" fill="#222"/><circle cx="180" cy="285" r="14" fill="#222"/>
+  <!-- impact -->
+  <path d="M232 215 L245 235 L268 228 L255 248 L275 262 L250 262 L248 285 L236 266 L215 275 L226 255 L208 240 L230 240 Z" fill="#e5532d" stroke="#222" stroke-width="2"/>
+  <!-- pedestrian, tipping over -->
+  <g transform="rotate(35 300 250)" stroke="#222" stroke-width="4" fill="none">
+    <circle cx="300" cy="190" r="14" fill="#ffd9a8"/>
+    <line x1="300" y1="204" x2="300" y2="250"/>
+    <line x1="300" y1="220" x2="278" y2="236"/><line x1="300" y1="220" x2="322" y2="236"/>
+    <line x1="300" y1="250" x2="284" y2="282"/><line x1="300" y1="250" x2="316" y2="282"/>
+  </g>
+  <text x="290" y="130" font-size="26" font-weight="700" fill="#e5532d">BONK</text>
+  <!-- summary text -->
+  <text x="430" y="110" font-size="20">"A car drives down a</text>
+  <text x="430" y="138" font-size="20">quiet street. A person</text>
+  <text x="430" y="166" font-size="20">is nearby. The weather</text>
+  <text x="430" y="194" font-size="20">appears clear."</text>
+  <rect x="470" y="250" width="255" height="50" rx="8" fill="#e6f4ea" stroke="#1a7f37" stroke-width="3"/>
+  <text x="597" y="283" font-size="22" font-weight="700" text-anchor="middle" fill="#1a7f37">✓ Summary complete</text>
+  <text x="400" y="405" font-size="18" text-anchor="middle" fill="#444">In one study, 19 of 20 AI summaries of a crash video left out the crash.</text>
+</svg>

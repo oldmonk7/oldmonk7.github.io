@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="360" fill="#fff"/>
+  <text x="400" y="44" font-size="22" font-weight="700" text-anchor="middle">WAS IT A STOP SIGN OR A YIELD SIGN?</text>
+  <rect x="20" y="70" width="370" height="220" fill="#f4f4f4" stroke="#222" stroke-width="3"/>
+  <rect x="410" y="70" width="370" height="220" fill="#f4f4f4" stroke="#222" stroke-width="3"/>
+  <text x="205" y="180" font-size="80" font-weight="700" text-anchor="middle">83.6%</text>
+  <text x="205" y="230" font-size="21" text-anchor="middle">after an accurate summary</text>
+  <text x="595" y="180" font-size="80" font-weight="700" text-anchor="middle" fill="#e5532d">44.8%</text>
+  <text x="595" y="230" font-size="21" text-anchor="middle">after a misleading summary</text>
+  <text x="400" y="325" font-size="16" text-anchor="middle" fill="#666">Same video. Different summary. Sim, Eiger, Kohno (Georgetown and UW), 2026.</text>
+</svg>

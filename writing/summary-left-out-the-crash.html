@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>The summary left out the crash | Shashank Garg</title>
+	<meta name="description" content="Writing got free. Reading did not. So we hand the reading to AI, and nobody reads the original." />
+	<link rel="canonical" href="https://www.shashankgarg.com/writing/summary-left-out-the-crash.html" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="The summary left out the crash" />
+	<meta property="og:description" content="Writing got free. Reading did not. So we hand the reading to AI, and nobody reads the original." />
+	<meta property="og:url" content="https://www.shashankgarg.com/writing/summary-left-out-the-crash.html" />
+	<meta property="og:image" content="https://www.shashankgarg.com/images/writing/og-summary-crash.png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="The summary left out the crash" />
+	<meta name="twitter:description" content="Of 20 AI summaries of a crash video, 19 left out the crash." />
+	<meta name="twitter:image" content="https://www.shashankgarg.com/images/writing/og-summary-crash.png" />
+	<style>
+		:root { --bg:#fff; --fg:#1a1a1a; --muted:#666; --line:#e5e5e5; --link:#0b57d0; --code:#f3f3f3; }
+		@media (prefers-color-scheme: dark) {
+			:root { --bg:#111; --fg:#e8e8e8; --muted:#9a9a9a; --line:#2a2a2a; --link:#8ab4f8; --code:#1d1d1d; }
+		}
+		* { box-sizing: border-box; }
+		body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+		main { max-width:640px; margin:0 auto; padding:56px 20px 48px; }
+		.back { font-size:0.9rem; }
+		h1 { font-size:2rem; line-height:1.2; margin:24px 0 4px; letter-spacing:-0.01em; }
+		.date { color:var(--muted); font-size:0.9rem; margin:0 0 32px; }
+		h2 { font-size:1.25rem; margin:36px 0 10px; }
+		p { margin:0 0 14px; }
+		ul, ol { padding-left:22px; margin:0 0 14px; }
+		li { margin:0 0 8px; }
+		a { color:var(--link); text-decoration:none; }
+		a:hover { text-decoration:underline; }
+		code { background:var(--code); padding:2px 6px; border-radius:4px; font-size:0.92em; }
+		img { max-width:100%; height:auto; display:block; margin:20px 0; border-radius:6px; }
+		hr { border:0; border-top:1px solid var(--line); margin:36px 0; }
+		footer { margin-top:48px; color:var(--muted); font-size:0.85rem; }
+	</style>
+</head>
+<body>
+<main>
+	<a class="back" href="/">&larr; Shashank Garg</a>
+	<h1>The summary left out the crash</h1>
+	<p class="date">December 16, 2026</p>
+
+	<p>Researchers showed people a short video. A car hits a pedestrian. Then they asked ChatGPT and Gemini to summarize it.</p>
+	<p>Of 20 AI summaries, 19 left out the crash.</p>
+	<p>Not a side detail. The crash. The one thing that happened.</p>
+	<img src="/images/writing/crash-vs-summary.svg" alt="What happened: a car hits a pedestrian. The AI summary (dramatization): a car drives down a quiet street, summary complete." />
+	<p>It gets worse. People who read a misleading summary later misremembered what they had seen with their own eyes. Asked whether the car passed a stop sign or a yield sign, 83.6% got it right after an accurate summary. After a misleading one, 44.8%. Telling them the summary was AI-written did not help. (<a href="https://arxiv.org/abs/2609.28820">Sim, Eiger, Kohno, Georgetown and UW, 2026</a>)</p>
+	<img src="/images/writing/memory-stat.svg" alt="Was it a stop sign or a yield sign? 83.6% correct after an accurate summary. 44.8% after a misleading one." />
+	<p>Keep that in mind. Now look at your inbox.</p>
+
+	<h2>Writing got free. Reading did not.</h2>
+	<p>Ten years ago a team had a few docs. A design doc. A runbook. A wiki page nobody updated, but at least somebody wrote it, slowly, by hand.</p>
+	<p>Writing was expensive, so we wrote less. That cost was a filter. If you spent three hours on a doc, you probably believed it mattered.</p>
+	<p>Then writing became free.</p>
+	<p>Now every PR comes with 400 lines of description. Every meeting has a transcript, a summary, and a summary of the summary. PRDs got longer and, according to people who write about product management, got read less.</p>
+	<p>There is a name for this now: <strong>workslop</strong>. AI work that looks like work but does not move anything forward. In a 2025 survey of 1,150 US workers, 40% said they got some in the last month. Each one took about two hours to deal with. (<a href="https://www.eweek.com/news/ai-tools-cause-workslop/">Stanford Social Media Lab and BetterUp, via eWeek</a>)</p>
+	<p>The cost of writing went to zero. The cost of reading did not move. So the bill moved from the writer to the reader.</p>
+	<img src="/images/writing/cost-of-text.svg" alt="The cost of writing a page fell to almost nothing. The cost of reading it stayed flat." />
+
+	<h2>So we hand the reading to the AI too</h2>
+	<p>Obvious fix. Too much text? Have an agent read it.</p>
+	<p>Here is the loop most teams are now in:</p>
+	<ol>
+		<li>AI writes the doc.</li>
+		<li>AI summarizes the doc.</li>
+		<li>A human reads the summary.</li>
+		<li>The human makes a decision.</li>
+	</ol>
+	<p>Count the humans who read the original. Zero.</p>
+	<p>"But nobody read the docs before AI either." True. The difference: back then, at least the writer had read it. Now, sometimes, nobody has.</p>
+	<img src="/images/writing/the-loop.svg" alt="AI writes, AI summarizes, a human skims, a human decides. Humans who read the original: 0." />
+	<p>This is fine if summaries are reliable. They are not, and the ways they fail are not random.</p>
+	<p><strong>They drop the important part.</strong> See: the crash.</p>
+	<p><strong>They make claims bigger than the source.</strong> Across about 4,900 summaries of science papers, LLMs had nearly five times the odds of overgeneralizing compared with expert summaries. The best part: when researchers asked them to be accurate, it got worse. Nearly twice as likely. Newer models did worse than older ones. (<a href="https://royalsocietypublishing.org/rsos/article/12/4/241776/235656/Generalization-bias-in-large-language-model">Peters and Chin-Yee, Royal Society Open Science, 2025</a>)</p>
+	<p><strong>They change the quote.</strong> When the BBC tested AI assistants on its own news, 51% of answers had significant issues. Of the quotes they pulled from BBC articles, 13% were changed or did not exist in the article at all. (<a href="https://www.theregister.com/2025/02/12/bbc_ai_news_accuracy/">BBC via The Register, 2025</a>)</p>
+	<p>And the more we trust the tool, the less we check it. A Microsoft and Carnegie Mellon survey of 319 knowledge workers found that confidence in AI went with less critical thinking. (<a href="https://www.theregister.com/2025/02/11/microsoft_study_ai_critical_thinking/">The Register, 2025</a>)</p>
+	<p>So we read less, trust more, and check less. Each step is reasonable. Together they are a slow-motion crash nobody remembers seeing.</p>
+
+	<h2>My rules</h2>
+	<p>People are pushing back. One popular post asks: <a href="https://segunakinyemi.com/blog/write-for-humans/">why should I read something you did not bother to write?</a> <a href="https://news.ycombinator.com/item?id=49337050">HN threads</a> keep landing on the same point: a short PR gets reviewed. A 1,000-line one gets waved through.</p>
+	<p>Here are my rules.</p>
+	<ol>
+		<li><strong>The author writes the TL;DR. By hand.</strong> If you cannot say why it matters in three sentences, you do not know yet.</li>
+		<li><strong>Summaries are for finding, not for deciding.</strong> A summary tells you where to look. It does not tell you what is true.</li>
+		<li><strong>Every claim links to a line.</strong> If the summary says "the team agreed to X," it points to where they agreed.</li>
+		<li><strong>Ask the agent what it left out.</strong> Yes, the same agent that left out the crash. You are not trusting the answer. You are getting a list of places to look. Then check one yourself.</li>
+		<li><strong>Length is a cost, not a flex.</strong> Ten pages is not proof of thinking. It is proof of a token budget.</li>
+	</ol>
+
+	<h2>One more way to see it</h2>
+	<p>For most of history, writing was proof of thought. Someone had to sit and decide what mattered. The cost was the filter.</p>
+	<p>That filter is gone. Text is now cheap, and anything cheap gets made in bulk.</p>
+	<p>So the thinking has to move somewhere. It moves to the reader. Reading is now the last place in the pipeline where a human decides what matters.</p>
+	<p><strong>Rule:</strong> if a decision matters, at least one human reads the original.</p>
+	<p>A summary is a guess about what you will care about. Sometimes it guesses the crash is a detail.</p>
+
+	<footer>&copy; Shashank Garg, 2020-2026</footer>
+</main>
+</body>
+</html>
